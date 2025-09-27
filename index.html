@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wat-A-Burger! Navbar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+.navbar {
+    background-color: #2e96a3;
+    padding: 10px 0;
+}
+
+.navbar-brand img {
+    height: 100px;
+width:150px;	
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff; 
+    font-weight: 500;
+    margin: 0 10px; 
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #ff914d; 
+}
+
+.btn-order {
+    background-color: #ff914d; 
+    color: #ffffff; 
+    border: none;
+    padding: 8px 20px;
+    font-weight: 500;
+    border-radius: 20px; 
+}
+
+.btn-order:hover {
+    background-color: #f77c38; 
+    color: #ffffff;
+}
+.carousel-caption{
+padding:200px ;	
+font-size:;
+font-weight: 900;
+color:white;
+text-shadow: 4px 4px 0px #E55A23;
+}
+.item-text{
+font-weight:25px;
+}
+.menu{
+margin:30px;
+display:flex 
+align-items:center;
+}
+.prefer{
+ background-color:#e55a23;
+ color:white;
+ font-weight: 700;
+ border-radius:30px;
+ padding: 0 px 5px;
+}
+.btn btn-warning{
+display:inline-block;
+border-radius:25px;
+ padding:10px 20px 30px 0px;
+ pad
+ margin-top:100px;
+ 
+}
+.menuimglist{
+display:flex;
+justify-content:space-around;
+margin-top:75px;
+
+}
+
+.imgelement{
+display:flex;
+justify-content:space-around;
+margin-top:50px;
+
+
+}
+</style>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src=" image\Header-Logo-03-1024x383.png" alt="Wat-a-Burger! Logo" height="30">
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">ABOUT US</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">MENU</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">GALLERY</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">FRANCHISE</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">STORE LOCATOR</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">CONTACT US</a>
+                </li>
+            </ul>
+            
+            <a href="#" class="btn btn-order">Order Online</a>
+        </div>
+    </div>
+</nav>
+
+		<!----carousel-----!>
+			<div class="carousel-inner">
+			   <div class="item active">
+				 <img src=" image\menu-1-1.png" alt="Los Angeles" >
+				<div class="carousel-caption">
+				  <h1>Menu</h1>
+				</div>
+			  </div>
+			</div>
+			<section class="menu">
+									   
+		           <div class="container">
+				       <div class="row">
+								<div class=" col-xs-2 col-sm-2 col-lg-2 col-md-2">
+								  <img src=" image\WAB-Homepage-Menu-Icons-1.png" class="img-responsive"height="100px"width="100px">
+								   <h3 class="item-text">BURGERS</h3>
+								</div>
+								<div class=" col-xs-2 col-sm-2 col-lg-2 col-md-2">
+								  <img src=" image\WAB-Homepage-Menu-Icons-2.png" class="img-responsive"height="100px"width="100px">
+								   <h3 class="item-text">WRAP AND SANDWICHES </h3>
+								</div>
+								<div class=" col-xs-2 col-sm-2 col-lg-2 col-md-2">
+								  <img src="image\My-project-1-1.png" class="img-responsive"height="100px"width="100px">
+								   <h3 class="item-text">SIGNATURE</h3>
+								</div>
+								<div class=" col-xs-2 col-sm-2 col-lg-2 col-md-2">
+								  <img src="image\WAB-Homepage-Menu-Icons-4.png" class="img-responsive"height="100px"width="100px">
+								   <h3 class="item-text">SIDES</h3>
+								</div>
+								<div class=" col-xs-2 col-sm-2 col-lg-2 col-md-2">
+								  <img src=" image\WAB-Homepage-Menu-Icons-6.png"class="img-responsive"height="100px"width="100px">
+								   <h3 class="item-text">DESSERTS</h3>
+								</div>
+								<div class=" col-xs-2 col-sm-2 col-lg-2 col-md-2">
+								  <img src="image\WAB-Homepage-Menu-Icons-5.png" class="img-responsive"height="100px"width="100px">
+								   <h3 class="item-text">BEVERAGES</h3>
+								</div>
+		<section class="menucard">
+			
+			
+		  <div class="container">
+		     <div class="row">
+				<div class=" col-xs-3 col-sm-3 col-lg-3 col-md-3">
+			        <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+			         <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+					<button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+			         <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+					<button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+			         <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+					<button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+			         <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+				</div>
+	
+				<div class=" col-xs-3 col-sm-3 col-lg-3 col-md-3">
+			       <p>39/-</p>
+				   <p>239/-</p>
+				   <p>89/-</p>
+				   <p>79/-</p>
+				   <p>169/-</p>
+				   <p>149/-</p>
+				   <p>169/-</p>
+				   <p>229/-</p>
+				   <p>159/-</p>
+				   <p>189/-</p>
+				</div>
+				
+				
+				 <div class=" col-xs-3 col-sm-3 col-lg-3 col-md-3">
+			        <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+			         <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+					<button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+			         <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+					<button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+			         <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+					<button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+			         <button class="prefer">veg</button>
+					<p>Veg Fantastic Slider</p>
+				</div>
+				
+				<div class=" col-xs-3 col-sm-3 col-lg-3 col-md-3">
+			       <p>39/-</p>
+				   <p>239/-</p>
+				   <p>89/-</p>
+				   <p>79/-</p>
+				   <p>169/-</p>
+				   <p>149/-</p>
+				   <p>169/-</p>
+				   <p>229/-</p>
+				   <p>159/-</p>
+				   <p>189/-</p>
+				</div>
+				
+				<p>*All prices are in Indian rupee excluding GST</p>
+				
+				<button type="button" class="btn btn-warning">order Now</button>
+		</section>
+								
+					<section class="menuimg">
+							
+						<div class="menuimglist">
+						  <img src="image\Sale-Banner-Top-1-1.png" alt="burger">
+						  <img src="image\Sale-Banner-Top-2.png" alt="burger">
+						</div>
+							
+							<div class="imgelement">
+								<img src=" image\Sale-Banner-Bottom-1-1.png" alt="milkshake">
+								<img src="image\Sale-Banner-Bottom-2-1.png" alt="burger">
+								<img src=" image\Sale-Banner-Bottom-3-1.png" alt="fries">
+								
+							</div>
+							
+				    </section>
+								  
+				   
+</body>
+</html>
